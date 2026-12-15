@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockFit - Tienda de indumentaria deportiva</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="encabezado">
+        <div class="encabezado__marca">
+            <img src="assets/img/logo.svg" alt="Logo de StockFit" width="44" height="44">
+            <div>
+                <h1>StockFit</h1>
+                <p>Indumentaria deportiva</p>
+            </div>
+        </div>
+        <p class="encabezado__carrito" aria-live="polite">🛒 Carrito: <strong id="contador-carrito">0</strong> unidades</p>
+    </header>
+
+    <main class="distribucion">
+        <section class="seccion-catalogo" aria-labelledby="titulo-catalogo">
+            <h2 id="titulo-catalogo">Catálogo</h2>
+            <div class="filtros">
+                <div class="campo">
+                    <label for="entrada-busqueda">Buscar producto</label>
+                    <input type="search" id="entrada-busqueda" placeholder="Ej: zapatillas">
+                </div>
+                <div class="campo">
+                    <label for="selector-categoria">Categoría</label>
+                    <select id="selector-categoria"></select>
+                </div>
+            </div>
+            <p id="estado-carga" class="estado-carga oculto" role="status">⏳ Cargando productos…</p>
+            <div id="catalogo" class="catalogo"></div>
+        </section>
+
+        <aside class="panel-carrito" aria-labelledby="titulo-carrito">
+            <h2 id="titulo-carrito">Tu carrito</h2>
+            <div id="items-carrito"></div>
+
+            <dl class="totales" aria-live="polite">
+                <div><dt>Subtotal</dt><dd id="texto-subtotal">$0</dd></div>
+                <div><dt id="etiqueta-ajuste">Ajuste por medio de pago</dt><dd id="texto-ajuste">$0</dd></div>
+                <div class="totales__final"><dt>Total</dt><dd id="texto-total">$0</dd></div>
+            </dl>
+
+            <form id="formulario-compra" class="formulario-compra" novalidate>
+                <div class="campo">
+                    <label for="entrada-nombre">Nombre y apellido</label>
+                    <input type="text" id="entrada-nombre" autocomplete="name">
+                </div>
+                <div class="campo">
+                    <label for="entrada-email">Correo electrónico</label>
+                    <input type="email" id="entrada-email" autocomplete="email">
+                </div>
+                <div class="campo">
+                    <label for="selector-pago">Medio de pago</label>
+                    <select id="selector-pago"></select>
+                </div>
+                <button type="submit" id="boton-finalizar-compra" class="boton boton--primario" disabled>Finalizar compra</button>
+            </form>
+            <button type="button" id="boton-vaciar-carrito" class="boton boton--secundario">Vaciar carrito</button>
+        </aside>
+
+        <section class="seccion-historial" aria-labelledby="titulo-historial">
+            <h2 id="titulo-historial">Mis compras</h2>
+            <div id="historial"></div>
+            <button type="button" id="boton-vaciar-historial" class="boton boton--secundario" disabled>Vaciar historial</button>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>StockFit · Proyecto final del curso de JavaScript · Los datos de compra son de fantasía.</p>
+        <button type="button" id="boton-restablecer" class="boton boton--peligro">Restablecer simulador</button>
+    </footer>
+</body>
+</html>
