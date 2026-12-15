@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tarjeta",
+    "nombre": "Tarjeta de crédito",
+    "ajustePorcentaje": 0
+  },
+  {
+    "id": "transferencia",
+    "nombre": "Transferencia bancaria",
+    "ajustePorcentaje": -10
+  },
+  {
+    "id": "efectivo",
+    "nombre": "Efectivo en sucursal",
+    "ajustePorcentaje": -5
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nombre": "Zapatillas Running",
+    "categoria": "Calzado",
+    "precio": 85000,
+    "stock": 10,
+    "descripcion": "Amortiguación liviana para correr todos los días.",
+    "imagen": "assets/img/zapatillas-running.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Zapatillas Trail",
+    "categoria": "Calzado",
+    "precio": 95000,
+    "stock": 6,
+    "descripcion": "Suela reforzada para senderos y terrenos irregulares.",
+    "imagen": "assets/img/zapatillas-trail.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Remera Deportiva",
+    "categoria": "Indumentaria",
+    "precio": 22000,
+    "stock": 15,
+    "descripcion": "Tela respirable que seca rápido.",
+    "imagen": "assets/img/remera-deportiva.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Short Deportivo",
+    "categoria": "Indumentaria",
+    "precio": 18000,
+    "stock": 12,
+    "descripcion": "Cintura elástica y bolsillos con cierre.",
+    "imagen": "assets/img/short-deportivo.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Campera Cortaviento",
+    "categoria": "Indumentaria",
+    "precio": 65000,
+    "stock": 6,
+    "descripcion": "Ligera y resistente al viento para entrenar al aire libre.",
+    "imagen": "assets/img/campera-cortaviento.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Medias",
+    "categoria": "Accesorios",
+    "precio": 6000,
+    "stock": 30,
+    "descripcion": "Pack deportivo con refuerzo en talón y punta.",
+    "imagen": "assets/img/medias.svg"
+  },
+  {
+    "id": 7,
+    "nombre": "Mochila",
+    "categoria": "Accesorios",
+    "precio": 35000,
+    "stock": 8,
+    "descripcion": "Espaciosa, con compartimento para calzado.",
+    "imagen": "assets/img/mochila.svg"
+  },
+  {
+    "id": 8,
+    "nombre": "Botella Térmica",
+    "categoria": "Accesorios",
+    "precio": 9000,
+    "stock": 0,
+    "descripcion": "Mantiene la temperatura hasta 12 horas.",
+    "imagen": "assets/img/botella-termica.svg"
+  },
+  {
+    "id": 9,
+    "nombre": "Gorra",
+    "categoria": "Accesorios",
+    "precio": 8500,
+    "stock": 20,
+    "descripcion": "Visera curva con cierre ajustable.",
+    "imagen": "assets/img/gorra.svg"
+  },
+  {
+    "id": 10,
+    "nombre": "Pelota de Fútbol",
+    "categoria": "Accesorios",
+    "precio": 28000,
+    "stock": 10,
+    "descripcion": "Tamaño 5, cosida a máquina.",
+    "imagen": "assets/img/pelota-futbol.svg"
+  }
+]
